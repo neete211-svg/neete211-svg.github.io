@@ -49,7 +49,7 @@ html{scroll-padding-top:16px}
 <label for="partner" class="partnerTitle">협업 일러스트 작가</label><select id="partner"><option value="" data-info="">협업 작가 없음</option><option value="someang" data-discount="30000" data-free="0" data-info="리깅, 일러스트 각각 3만 원 할인 · 선착순 1명 10% 이벤트는 별도 문의해 주세요.">someang · 리깅, 일러스트 각각 3만 원 할인</option><option value="류진" data-discount="30000" data-free="1" data-info="리깅, 일러스트 각각 3만 원 할인 · 표정 1종 제작 및 리깅 무료">류진 · 리깅, 일러스트 각각 3만 원 할인 + 표정 1종 무료</option><option value="이지오" data-discount="30000" data-free="0" data-info="리깅, 일러스트 각각 3만 원 할인">이지오 · 리깅, 일러스트 각각 3만 원 할인</option><option value="SHYAKA" data-discount="30000" data-free="0" data-info="리깅, 일러스트 각각 3만 원 할인">SHYAKA · 리깅, 일러스트 각각 3만 원 할인</option><option value="강네네" data-discount="50000" data-free="1" data-info="리깅, 일러스트 각각 5만 원 할인 · 표정 1종 제작 및 리깅 무료">강네네 · 리깅, 일러스트 각각 5만 원 할인 + 표정 1종 무료</option><option value="기타 협업 문의" data-info="협업 작가 이름을 신청 양식에 적어 주세요.">기타 협업 문의</option></select>
 <div id="benefit" aria-live="polite"></div><small>리깅 할인만 예상 견적에 반영돼요. 일러스트 할인은 해당 작가님께 적용받으세요.</small></section>
 <details id="sample" open=""><summary>미루의 리깅 쇼케이스</summary>
-<div id="player"><iframe title="미루 리깅 작업물 01" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen="" loading="lazy" src="./미루 MIRU · Live2D 리깅 견적_files/Vmvztd8mRJY.html"></iframe></div><div class="videos" id="videos" role="group" aria-label="재생할 작업물 선택"><button type="button" aria-pressed="true">작업물 01</button><button type="button" aria-pressed="false">작업물 02</button><button type="button" aria-pressed="false">작업물 03</button><button type="button" aria-pressed="false">작업물 04</button></div>
+<div id="player"><iframe title="미루 리깅 Showcase 01" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen="" loading="lazy" src="./미루 MIRU · Live2D 리깅 견적_files/Vmvztd8mRJY.html"></iframe></div><div class="videos" id="videos" role="group" aria-label="재생할 작업물 선택"><button type="button" aria-pressed="true">작업물 01</button><button type="button" aria-pressed="false">작업물 02</button><button type="button" aria-pressed="false">작업물 03</button><button type="button" aria-pressed="false">작업물 04</button></div>
 <p id="playHelp">PC에서 파일을 바로 열면 YouTube 오류 153이 발생할 수 있어요. 이 경우 웹 서버에 올린 주소에서 재생해 주세요.</p></details></div>
 <aside><div class="line"><b>예상 견적</b><button id="reset">견적 초기화</button></div><div id="total" aria-live="polite">500,000원</div><div id="items"><div class="line"><span>LD 반신</span><b>500,000원</b></div></div><p>결제 전 파츠 분리 PSD를 아트머그 문의에 첨부해 최종 견적을 확인해 주세요.</p><hr style="border:0;border-top:1px solid #e0eeef;margin:20px 0">
 <h2 id="form">신청 양식</h2><textarea id="notes" rows="5" aria-label="신청자 및 캐릭터 정보" placeholder="닉네임 (한글 / 영문) 및 입금자명
@@ -65,7 +65,7 @@ $('options').innerHTML=list.map(([name,price,hint],i)=>'<label class="row"><inpu
 const videos=['Vmvztd8mRJY','uAsAba79NBY','vXubKbYLsDU','0Hj6snvOze8'];
 function selectVideo(i){
  const frame=document.createElement('iframe');
- frame.title='미루 리깅 작업물 0'+(i+1);
+ frame.title='미루 리깅 Showcase 0'+(i+1);
  frame.referrerPolicy='strict-origin-when-cross-origin';
  frame.allow='encrypted-media; picture-in-picture; fullscreen';
  frame.allowFullscreen=true;
@@ -74,8 +74,9 @@ function selectVideo(i){
  $('player').replaceChildren(frame);
  Array.from($('videos').children).forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
 }
+ $('videos').replaceChildren();
 videos.forEach((v,i)=>{
- const btn=document.createElement('button');btn.type='button';btn.textContent='작업물 0'+(i+1);
+ const btn=document.createElement('button');btn.type='button';btn.textContent='Showcase 0'+(i+1);
  btn.onclick=()=>{if(btn.getAttribute('aria-pressed')!=='true')selectVideo(i)};
  $('videos').append(btn);
 });
