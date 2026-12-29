@@ -39,6 +39,18 @@ html{scroll-padding-top:16px}
 .saving{color:#106c57;font-weight:650}.saving b{white-space:nowrap}
 #partner{font-size:14px}
 @media(max-width:540px){#partner{font-size:12px}}
+ /* 사이드 메뉴 숨기기 */
+nav {
+    display: none !important;
+}
+
+/* 사이드 메뉴가 차지하던 공간 제거 */
+@media (min-width: 1040px) {
+    main {
+        max-width: 1040px;
+        padding-right: 22px;
+    }
+}
 .types label span{font-weight:700}.types label small{display:inline-block;color:#496963;font-size:12px;line-height:1.55;margin:5px 0 7px}.types label small{display:block}.types label br{display:none}</style>
 </head><body><main><header></header><nav aria-label="바로가기"><a href="file:///C:/Users/aaa/Desktop/MIRU-recovery/index.html#sample"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6Q3 4 5 4H19Q21 4 21 6V18Q21 20 19 20H5Q3 20 3 18ZM10 9L15 12L10 15Z"></path></svg>쇼케이스</a><a href="file:///C:/Users/aaa/Desktop/MIRU-recovery/index.html#quote"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3H19V21H5ZM8 7H16M9 12H10M14 12H15M9 16H10M14 16H15"></path></svg>견적 계산</a><a href="file:///C:/Users/aaa/Desktop/MIRU-recovery/index.html#form"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5H4V21H20V5H17M8 3H16V7H8ZM8 12H16M8 16H13"></path></svg>신청 양식</a></nav>
 <section class="hero"><img class="avatar" alt="미루 나뭇잎 프로필" src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDYwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJsZWFmIiB4Mj0iMSIgeTI9Ii4zIj48c3RvcCBzdG9wLWNvbG9yPSIjNzdhZThjIi8+PHN0b3Agb2Zmc2V0PSIuNTciIHN0b3AtY29sb3I9IiM2Mzk2NzgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM1MzgxNjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IndoaXRlIi8+CjxnIHN0cm9rZT0iIzExMWUxNyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KPHBhdGggZmlsbD0idXJsKCNsZWFmKSIgc3Ryb2tlLXdpZHRoPSI2IiBkPSJNMTgyIDQyMyBRMTUxIDQyMyAxMzAgNDExIFExMzkgNDA0IDE1NiA0MDQgUTEyNiAzODAgMTI5IDM1MCBMMTM1IDMwMyBRMTE2IDIzNiAxNTIgMTkxIEMxNzYgMTcwIDE5MyAxNzIgMTg4IDExMiBDMTk3IDEzMSAyMDYgMTMzIDIxNCAxNjMgUTIxOSAxODYgMjQ0IDIzMCBDMjU5IDI1MiAyNDMgMjkwIDIzOSAzMTAgQzIzMiAzMzkgMjA1IDM0MCAyMTQgMzY2IEwyMTMgMzg2IFEyNDAgMzUwIDI5MCAzNDEgQzM1MCAzMjggMzczIDI3NiA0NzcgMjc1IEM0ODQgMzAzIDQ4MSAzNDAgNDcxIDM2NyBRNDYwIDQwOSA0MjQgNDMwIEM0MjYgNDEyIDQyNiAzOTIgNDAwIDQxNCBRMzc2IDQzMiAzOTUgNDQwIEMzNzMgNDYyIDMyNiA0ODYgMjg1IDQ2OCBRMjQ4IDQ1NiAyMzggNDQxIFEyNTUgNDMwIDIzOSA0MzAgWiIvPgo8cGF0aCBmaWxsPSIjNTA3ZTVkIiBzdHJva2U9Im5vbmUiIGQ9Ik0xODQgNDIwIFEyMjAgNDA0IDMzMCAzNzIgUTQwNyAzMzQgNDc1IDI4MSBRNDg1IDM4NSA0MjggNDI0IFE0MjggMzg4IDQwMSA0MTAgUTM3NCA0MjggMzkwIDQzOSBRMzA0IDUwNiAyNDIgNDQxIFEyNTYgNDI3IDIzNCA0MjZaIi8+CjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNSIgZD0iTTExNCAzOTQgUTEyOSA0MTYgMTgyIDQyMyBRMTkwIDQ1MCAyMDcgNDY0Ii8+CjxwYXRoIGZpbGw9IiMxMDIxMTgiIHN0cm9rZT0ibm9uZSIgZD0iTTE4MCA0MjIgUTE4NCAzNzUgMTk3IDE4MyBRMjAzIDE2OCAxOTkgMjExIEwxODUgNDE3IFEyMjQgNDA1IDMwOSAzNzMgUTMyNSAzNzIgMjI0IDQxMCBMMTg0IDQyNVogTTMyOSAzNjcgUTM5NiAzNDAgNDc4IDI3NiBMNDc5IDI4MSBRMzk3IDM0MiAzMjkgMzY3IE0xMzEgMjkwIFExNTkgMzUzIDE3OCAzOTEgUTE0NiAzMzMgMTMxIDI5MCBNMTU0IDQwMiBMMTc4IDQxNiBMMTU0IDM5N1oiLz4KPC9nPjwvc3ZnPg==">
